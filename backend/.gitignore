@@ -1,0 +1,6 @@
+node_modules/
+.env
+phishblock.db
+phishblock.db-shm
+phishblock.db-wal
+.DS_Store
