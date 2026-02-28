@@ -19,22 +19,22 @@ api.interceptors.request.use((config) => {
 
 // Auth
 export const register = (username, email, password) =>
-    api.post('/api/auth/register', { username, email, password });
+    api.post('/auth/register', { username, email, password });
 
 export const login = (username, password) =>
-    api.post('/api/auth/login', { username, password });
+    api.post('/auth/login', { username, password });
 
-export const getProfile = () => api.get('/api/auth/profile');
+export const getProfile = () => api.get('/auth/profile');
 
 // Analysis
 export const analyzeEmail = (content) =>
-    api.post('/api/analyze/email', { content });
+    api.post('/analyze/email', { content });
 
 export const scanUrl = (url) =>
-    api.post('/api/analyze/url', { url });
+    api.post('/analyze/url', { url });
 
 // Dashboard
-export const getHistory = () => api.get('/api/history');
-export const getDashboardStats = () => api.get('/api/dashboard/stats');
+export const getHistory = () => api.get('/history');
+export const getDashboardStats = () => api.get('/dashboard/stats');
 
 export default api;
